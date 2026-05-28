@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics | NexGen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand brand-logo" href="index.html"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</a>
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <i class="fa-solid fa-bars text-main"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-categories">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="electronics.html"><i class="fa-solid fa-bolt"></i> Electronics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mobile.html"><i class="fa-solid fa-mobile-screen"></i> Mobile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gaming.html"><i class="fa-solid fa-gamepad"></i> Gaming</a></li>
+                    <li class="nav-item"><a class="nav-link" href="laptop.html"><i class="fa-solid fa-laptop"></i> Laptop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accessories.html"><i class="fa-solid fa-headphones"></i> Accessories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                </ul>
+                <form class="d-flex me-3 position-relative search-form" role="search">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input class="form-control glass-input search-input" type="search" placeholder="Search..." id="searchInput">
+                </form>
+                <div class="d-flex gap-2 align-items-center mt-2 mt-lg-0">
+                    <a href="cart.html" class="btn glass-btn position-relative rounded-circle me-2" title="Cart">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge">0</span>
+                    </a>
+                    <button class="btn glass-btn rounded-circle theme-toggle-btn" id="darkModeToggle" title="Toggle Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="theme-switcher dropdown">
+                        <button class="btn glass-btn dropdown-toggle rounded-pill px-3" type="button" data-bs-toggle="dropdown">
+                            <i class="fa-solid fa-palette"></i> Theme
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end glass-dropdown">
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="blue"><span class="color-dot bg-blue"></span> Blue</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="purple"><span class="color-dot bg-purple"></span> Purple</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="green"><span class="color-dot bg-green"></span> Green</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="orange"><span class="color-dot bg-orange"></span> Orange</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="category-hero">
+        <div class="container reveal-up">
+            <h1 class="hero-title"><span class="gradient-text">Smart</span> Electronics</h1>
+            <p class="lead text-muted-custom mb-4">Elevate your living space with cutting-edge smart home and media devices.</p>
+        </div>
+    </header>
+
+    <!-- Product Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">Premium</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/tcl.webp" alt="Smart TV 4K HDR" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">Smart TV 4K HDR</h3>
+
+            <p class="product-desc flex-grow-1">
+                Immersive 65-inch OLED display with vibrant colors.
+            </p>
+
+            <div class="product-price">$1,299</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">Best Seller</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/which.jpg" alt="Gaming Mouse" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">Smart Watch Pro</h3>
+
+            <p class="product-desc flex-grow-1">
+                Advanced health tracking and cellular connectivity.
+            </p>
+
+            <div class="product-price">$399</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">New</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/speaker.webp" alt="Gaming Mouse" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">Bluetooth Speaker</h3>
+
+            <p class="product-desc flex-grow-1">
+                360-degree surround sound with 24h battery life.
+            </p>
+
+            <div class="product-price">$149</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">Top Rated</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/dslr.jpg" alt="Gaming Mouse" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">DSLR Camera 8K</h3>
+
+            <p class="product-desc flex-grow-1">
+                Professional grade mirrorless camera body.
+            </p>
+
+            <div class="product-price">$2,499</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 5 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">Premium</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/head.jpg" alt="Gaming Mouse" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">Studio Headphones</h3>
+
+            <p class="product-desc flex-grow-1">
+                Active noise cancellation with high-res audio.
+            </p>
+
+            <div class="product-price">$299</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 6 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">Trending</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/samsung.webp" alt="Gaming Mouse" class="product-image"">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">Ultra Tablet</h3>
+
+            <p class="product-desc flex-grow-1">
+                12-inch display perfect for creative professionals.
+            </p>
+
+            <div class="product-price">$799</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 7 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">Limited</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/camra.jpg" alt="Gaming Mouse" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">4K Action Cam</h3>
+
+            <p class="product-desc flex-grow-1">
+                Waterproof and rugged camera for extreme sports.
+            </p>
+
+            <div class="product-price">$349</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+                <!-- Card 8 -->
+                <div class="col-md-6 col-lg-3 product-item reveal-up">
+    <div class="glass-card h-100 d-flex flex-column">
+        <div class="quality-badge">New</div>
+
+        <div class="product-img-wrapper">
+            <img src="image/home.jpg" alt="Gaming Mouse" class="product-image">
+        </div>
+
+        <div class="product-details flex-grow-1 d-flex flex-column">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3 class="product-title">Smart Home Hub</h3>
+
+            <p class="product-desc flex-grow-1">
+                Control all your devices from one central command center.
+            </p>
+
+            <div class="product-price">$199</div>
+
+            <div class="quantity-selector mb-3">
+                <button class="quantity-btn qty-minus">-</button>
+                <input type="number" class="quantity-input" value="1" min="1" readonly>
+                <button class="quantity-btn qty-plus">+</button>
+            </div>
+
+            <div class="card-actions mt-auto">
+                <button class="btn glass-btn add-to-cart w-100 mb-2">
+                    <i class="fa-solid fa-cart-plus me-1"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-accent buy-now w-100">
+                    <i class="fa-solid fa-bolt me-1"></i> Buy Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pb-4">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <h4 class="brand-logo mb-3"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</h4>
+                    <p class="text-muted-custom">The ultimate premium destination for tech enthusiasts.</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row">
+                        <div class="col-sm-4"><h5 class="text-main">Links</h5><ul class="list-unstyled"><li><a href="index.html" class="text-muted-custom">Home</a></li><li><a href="cart.html" class="text-muted-custom">Cart & Checkout</a></li></ul></div>
+                        <div class="col-sm-4"><h5 class="text-main">Categories</h5><ul class="list-unstyled"><li><a href="electronics.html" class="text-muted-custom">Electronics</a></li><li><a href="gaming.html" class="text-muted-custom">Gaming</a></li></ul></div>
+                        <div class="col-sm-4"><h5 class="text-main">Support</h5><ul class="list-unstyled"><li><a href="contact.html" class="text-muted-custom">Contact Us</a></li></ul></div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-muted-custom border-top border-secondary pt-4">
+                &copy; 2026 NexGen Showcase. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

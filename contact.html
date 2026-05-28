@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | NexGen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand brand-logo" href="index.html"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</a>
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <i class="fa-solid fa-bars text-main"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-categories">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="electronics.html"><i class="fa-solid fa-bolt"></i> Electronics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mobile.html"><i class="fa-solid fa-mobile-screen"></i> Mobile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gaming.html"><i class="fa-solid fa-gamepad"></i> Gaming</a></li>
+                    <li class="nav-item"><a class="nav-link" href="laptop.html"><i class="fa-solid fa-laptop"></i> Laptop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accessories.html"><i class="fa-solid fa-headphones"></i> Accessories</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                </ul>
+                <form class="d-flex me-3 position-relative search-form" role="search">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input class="form-control glass-input search-input" type="search" placeholder="Search..." id="searchInput">
+                </form>
+                <div class="d-flex gap-2 align-items-center mt-2 mt-lg-0">
+                    <a href="cart.html" class="btn glass-btn position-relative rounded-circle me-2" title="Cart">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge">0</span>
+                    </a>
+                    <button class="btn glass-btn rounded-circle theme-toggle-btn" id="darkModeToggle" title="Toggle Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="theme-switcher dropdown">
+                        <button class="btn glass-btn dropdown-toggle rounded-pill px-3" type="button" data-bs-toggle="dropdown">
+                            <i class="fa-solid fa-palette"></i> Theme
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end glass-dropdown">
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="blue"><span class="color-dot bg-blue"></span> Blue</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="purple"><span class="color-dot bg-purple"></span> Purple</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="green"><span class="color-dot bg-green"></span> Green</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="orange"><span class="color-dot bg-orange"></span> Orange</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="category-hero" style="padding-bottom: 40px;">
+        <div class="container reveal-up">
+            <h1 class="hero-title">Get in <span class="gradient-text">Touch</span></h1>
+            <p class="lead text-muted-custom">We'd love to hear from you. Our team is always here to help.</p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Left Column: Details & Map -->
+                <div class="col-lg-5 reveal-up">
+                    <h3 class="fw-bold mb-4">Contact Information</h3>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h5 class="mb-1 text-main">Karachi</h5>
+                            <p class="mb-0 text-muted-custom">Plot No. A-7 Shop No. S3<br>Allah Wala Town, Korangi Crossing Karachi</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h5 class="mb-1 text-main">Email Support</h5>
+                            <p class="mb-0 text-muted-custom">jaswant@nexgen.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h5 class="mb-1 text-main">Phone Line</h5>
+                            <p class="mb-0 text-muted-custom">+92 3341292674</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 mb-4">
+                        <h5 class="text-main mb-3">Connect With Us</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="btn glass-btn rounded-circle"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="btn glass-btn rounded-circle"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="btn glass-btn rounded-circle"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="btn glass-btn rounded-circle"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="map-placeholder mt-4">
+                        <div class="text-center">
+                            <i class="fa-solid fa-map-location-dot fa-2x mb-2"></i>
+                            <p class="mb-0">Interactive Map Placeholder</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Form -->
+                <div class="col-lg-7 reveal-up" style="transition-delay: 100ms">
+                    <div class="glass-panel">
+                        <h3 class="fw-bold mb-4">Send Us a Message</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control glass-input" id="name" placeholder="John Doe" required>
+                                    <div class="invalid-feedback">Please enter your full name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-control glass-input" id="email" placeholder="john@example.com" required>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control glass-input" id="phone" placeholder="+1 (555) 000-0000" required>
+                                    <div class="invalid-feedback">Please enter your phone number.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Subject</label>
+                                    <input type="text" class="form-control glass-input" id="subject" placeholder="How can we help?" required>
+                                    <div class="invalid-feedback">Please enter a subject.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control glass-input" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                    <div class="invalid-feedback">Please enter your message.</div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="d-flex flex-wrap gap-3 mt-2">
+                                        <button type="submit" class="btn btn-accent px-4 py-3"><i class="fa-solid fa-paper-plane me-2"></i> Send Message</button>
+                                        <a href="https://wa.me/" target="_blank" class="btn btn-whatsapp px-4 py-3"><i class="fa-brands fa-whatsapp me-2"></i> WhatsApp Contact</a>
+                                        <a href="tel:+15551234567" class="btn glass-btn px-4 py-3"><i class="fa-solid fa-phone me-2"></i> Call Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pb-4">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <h4 class="brand-logo mb-3"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</h4>
+                    <p class="text-muted-custom">The ultimate premium destination for tech enthusiasts.</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row">
+                        <div class="col-sm-4"><h5 class="text-main">Links</h5><ul class="list-unstyled"><li><a href="index.html" class="text-muted-custom">Home</a></li><li><a href="cart.html" class="text-muted-custom">Cart & Checkout</a></li></ul></div>
+                        <div class="col-sm-4"><h5 class="text-main">Categories</h5><ul class="list-unstyled"><li><a href="electronics.html" class="text-muted-custom">Electronics</a></li><li><a href="gaming.html" class="text-muted-custom">Gaming</a></li></ul></div>
+                        <div class="col-sm-4"><h5 class="text-main">Support</h5><ul class="list-unstyled"><li><a href="contact.html" class="text-muted-custom">Contact Us</a></li></ul></div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-muted-custom border-top border-secondary pt-4">
+                &copy; 2026 NexGen Showcase. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart & Checkout | NexGen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="cart-container">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav no-print" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand brand-logo" href="index.html"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</a>
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <i class="fa-solid fa-bars text-main"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-categories">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="electronics.html"><i class="fa-solid fa-bolt"></i> Electronics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mobile.html"><i class="fa-solid fa-mobile-screen"></i> Mobile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gaming.html"><i class="fa-solid fa-gamepad"></i> Gaming</a></li>
+                    <li class="nav-item"><a class="nav-link" href="laptop.html"><i class="fa-solid fa-laptop"></i> Laptop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accessories.html"><i class="fa-solid fa-headphones"></i> Accessories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                </ul>
+                <div class="d-flex gap-2 align-items-center mt-2 mt-lg-0 ms-auto">
+                    <a href="cart.html" class="btn glass-btn position-relative rounded-circle me-2 active" title="Cart">
+                        <i class="fa-solid fa-cart-shopping text-accent"></i>
+                        <span class="cart-badge">0</span>
+                    </a>
+                    <button class="btn glass-btn rounded-circle theme-toggle-btn" id="darkModeToggle" title="Toggle Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="theme-switcher dropdown">
+                        <button class="btn glass-btn dropdown-toggle rounded-pill px-3" type="button" data-bs-toggle="dropdown">
+                            <i class="fa-solid fa-palette"></i> Theme
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end glass-dropdown">
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="blue"><span class="color-dot bg-blue"></span> Blue</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="purple"><span class="color-dot bg-purple"></span> Purple</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="green"><span class="color-dot bg-green"></span> Green</a></li>
+                            <li><a class="dropdown-item theme-option" href="#" data-theme-value="orange"><span class="color-dot bg-orange"></span> Orange</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="category-hero no-print" style="padding-bottom: 40px;">
+        <div class="container reveal-up">
+            <h1 class="hero-title">Your <span class="gradient-text">Shopping Cart</span></h1>
+        </div>
+    </header>
+
+    <div class="container pb-5">
+        
+        <!-- Cart & Checkout Section -->
+        <div id="cart-checkout-section" class="reveal-up">
+            <div class="row g-4">
+                
+                <!-- Cart Items Table -->
+                <div class="col-lg-8">
+                    <div class="glass-panel h-100">
+                        <h4 class="fw-bold mb-4">Selected Products</h4>
+                        <table class="billing-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Subtotal</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="cart-tbody">
+                                <!-- Cart items populated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="col-lg-4">
+                    <div class="glass-panel sticky-top" style="top: 100px;">
+                        <h4 class="fw-bold mb-4">Order Summary</h4>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-muted-custom">Total Items</span>
+                            <span id="total-items" class="fw-bold text-main">0 items</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-muted-custom">Items Subtotal</span>
+                            <span id="subtotal" class="fw-bold text-main">$0.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3 pb-3 border-bottom border-secondary">
+                            <span class="text-muted-custom">Delivery Charges</span>
+                            <span id="delivery" class="fw-bold text-main">$0.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-4">
+                            <span class="fw-bold fs-5">Grand Total</span>
+                            <span id="grand-total" class="fw-bold fs-5 text-accent">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Checkout Form Section -->
+            <div id="checkout-form-section" class="row mt-5" style="display: none;">
+                <div class="col-12">
+                    <div class="glass-panel border-accent">
+                        <h3 class="fw-bold mb-4 text-accent"><i class="fa-solid fa-truck-fast me-2"></i> Confirm Order Details</h3>
+                        <form id="checkoutForm" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control glass-input" id="co-name" placeholder="John Doe" required>
+                                    <div class="invalid-feedback">Name is required.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control glass-input" id="co-phone" placeholder="+1 555-1234" required>
+                                    <div class="invalid-feedback">Phone number is required.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-control glass-input" id="co-email" placeholder="john@example.com" required>
+                                    <div class="invalid-feedback">Email is required.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">City</label>
+                                    <input type="text" class="form-control glass-input" id="co-city" placeholder="New York" required>
+                                    <div class="invalid-feedback">City is required.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Delivery Address</label>
+                                    <input type="text" class="form-control glass-input" id="co-address" placeholder="123 Main St, Apt 4B" required>
+                                    <div class="invalid-feedback">Address is required.</div>
+                                </div>
+                                <div class="col-12 text-end mt-4">
+                                    <button type="submit" class="btn btn-accent btn-lg px-5 py-3 rounded-pill"><i class="fa-solid fa-check-circle me-2"></i> Confirm Order</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Invoice Section (Hidden by Default) -->
+        <div id="invoice-section" class="invoice-container reveal-up">
+            <div class="glass-panel">
+                
+                <div class="invoice-header d-flex justify-content-between align-items-center flex-wrap">
+                    <div>
+                        <h2 class="brand-logo mb-1"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</h2>
+                        <p class="text-muted-custom mb-0">Premium Electronics & Accessories</p>
+                    </div>
+                    <div class="text-end mt-3 mt-md-0">
+                        <h3 class="text-accent fw-bold mb-1">INVOICE</h3>
+                        <p class="mb-0 text-muted-custom">Order: <span id="inv-order-id" class="text-main fw-bold"></span></p>
+                        <p class="mb-0 text-muted-custom">Date: <span id="inv-date" class="text-main"></span></p>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-4">
+                    <div class="col-md-6">
+                        <div class="invoice-details h-100">
+                            <h5 class="text-accent mb-3">Billed To:</h5>
+                            <p class="mb-1 fw-bold" id="inv-name"></p>
+                            <p class="mb-1 text-muted-custom"><i class="fa-solid fa-phone me-2"></i> <span id="inv-phone"></span></p>
+                            <p class="mb-1 text-muted-custom"><i class="fa-solid fa-envelope me-2"></i> <span id="inv-email"></span></p>
+                            <p class="mb-0 text-muted-custom"><i class="fa-solid fa-location-dot me-2"></i> <span id="inv-address"></span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-responsive mb-4">
+                    <table class="billing-table">
+                        <thead>
+                            <tr>
+                                <th>Product Details</th>
+                                <th>Unit Price</th>
+                                <th>Qty</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody id="invoice-tbody">
+                            <!-- Injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="row justify-content-end mb-5">
+                    <div class="col-md-5 col-lg-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted-custom">Subtotal:</span>
+                            <span class="fw-bold" id="inv-subtotal"></span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2 border-bottom border-secondary pb-2">
+                            <span class="text-muted-custom">Delivery Charge:</span>
+                            <span class="fw-bold" id="inv-delivery"></span>
+                        </div>
+                        <div class="d-flex justify-content-between mt-3">
+                            <span class="fs-5 fw-bold">Grand Total:</span>
+                            <span class="fs-5 fw-bold text-accent" id="inv-total"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center no-print border-top border-secondary pt-4 mt-2">
+                    <h5 class="mb-4 text-main">Order Confirmed! Share or save your invoice:</h5>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <button id="btn-whatsapp" class="btn btn-whatsapp px-4 py-2"><i class="fa-brands fa-whatsapp me-2"></i> Share on WhatsApp</button>
+                        <button id="btn-copy" class="btn btn-accent px-4 py-2"><i class="fa-regular fa-copy me-2"></i> Copy Bill</button>
+                        <button id="btn-print" class="btn glass-btn px-4 py-2"><i class="fa-solid fa-print me-2"></i> Print Bill</button>
+                        <a href="index.html" class="btn glass-btn px-4 py-2 ms-md-4">Continue Shopping</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer pb-4 no-print">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <h4 class="brand-logo mb-3"><i class="fa-solid fa-layer-group text-accent me-2"></i>NexGen</h4>
+                    <p class="text-muted-custom">The ultimate premium destination for tech enthusiasts.</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row">
+                        <div class="col-sm-4"><h5 class="text-main">Links</h5><ul class="list-unstyled"><li><a href="index.html" class="text-muted-custom">Home</a></li><li><a href="cart.html" class="text-muted-custom">Cart & Checkout</a></li></ul></div>
+                        <div class="col-sm-4"><h5 class="text-main">Categories</h5><ul class="list-unstyled"><li><a href="electronics.html" class="text-muted-custom">Electronics</a></li><li><a href="gaming.html" class="text-muted-custom">Gaming</a></li></ul></div>
+                        <div class="col-sm-4"><h5 class="text-main">Support</h5><ul class="list-unstyled"><li><a href="contact.html" class="text-muted-custom">Contact Us</a></li></ul></div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-muted-custom border-top border-secondary pt-4">
+                &copy; 2026 NexGen Showcase. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
